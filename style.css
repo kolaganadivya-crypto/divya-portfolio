@@ -1,0 +1,460 @@
+
+/* General Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+    line-height: 1.7;
+}
+
+:root {
+    --purple: #a78bfa;
+    --card: #151f32;
+    --text: #b8c2d6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navigation Bar */
+
+header {
+    background: #111827;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #29364d;
+}
+
+header h2 {
+    font-size: 28px;
+}
+
+header h2 span,
+section h2 span,
+.hero h1 span {
+    color: var(--purple);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--text);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--purple);
+}
+
+/* Home Section */
+
+.hero {
+    min-height: 85vh;
+    padding: 70px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h3 {
+    color: var(--purple);
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--purple);
+    color: #111827;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #c4b5fd;
+    transform: translateY(-3px);
+}
+
+/* Profile Photo */
+
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid var(--purple);
+    box-shadow: 0 0 35px rgba(167, 139, 250, 0.3);
+}
+
+/* Common Sections */
+
+section:not(.hero) {
+    padding: 80px 8%;
+    text-align: center;
+    scroll-margin-top: 75px;
+}
+
+section:not(.hero) > h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+section:not(.hero) > p {
+    color: var(--text);
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Skills and Projects */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #29364d;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: var(--purple);
+}
+
+.card h3 {
+    color: var(--purple);
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--text);
+}
+
+/* Contact */
+
+#contact {
+    background: #111827;
+}
+
+#contact p {
+    margin: 10px auto;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #070c17;
+    color: var(--text);
+    border-top: 1px solid #29364d;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+   
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+    border: 7px solid var(--purple);
+    box-shadow: 0 0 35px rgba(167, 139, 250, 0.3);
+}
+
+/* LinkedIn and GitHub Buttons */
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-btn {
+    padding: 10px 25px;
+    border: 1px solid #a78bfa;
+    border-radius: 7px;
+    color: #a78bfa;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-btn:hover {
+    background: #a78bfa;
+    color: #0b1120;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .social-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Resume Section */
+
+#resume {
+    background: #111827;
+    text-align: center;
+    padding: 80px 8%;
+    scroll-margin-top: 75px;
+}
+
+#resume h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+#resume h2 span {
+    color: #a78bfa;
+}
+
+#resume p {
+    color: #b8c2d6;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.resume-btn {
+    display: inline-block;
+    background: #a78bfa;
+    color: #111827;
+    padding: 13px 28px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    background: #c4b5fd;
+    transform: translateY(-3px);
+}
+
+/* Certificates Section */
+
+#certificates {
+    background: #0b1120;
+    text-align: center;
+    padding: 80px 8%;
+    scroll-margin-top: 75px;
+}
+
+#certificates h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+#certificates h2 span {
+    color: #a78bfa;
+}
+
+/* Contact Section Styling */
+
+#contact {
+    background: #111827;
+    text-align: center;
+    padding: 80px 8%;
+}
+
+#contact h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+#contact p {
+    color: #b8c2d6;
+    margin: 12px auto;
+}
+
+.contact-details {
+    margin-top: 25px;
+}
+
+.contact-details a {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    color: #c4b5fd;
+    text-decoration: underline;
+}
+
+/* Portfolio Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-text {
+    animation: fadeIn 1s ease-in-out;
+}
+
+.hero-image {
+    animation: fadeIn 1.3s ease-in-out;
+}
+
+section:not(.hero) {
+    animation: fadeIn 1s ease-in-out;
+}
+
+.card {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+.hero-image img {
+    transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+}
+
+/* Smooth button animation */
+
+.btn,
+.social-btn,
+.resume-btn {
+    transition: all 0.3s ease;
+}
+
+/* Extra Mobile Responsive Design */
+
+@media (max-width: 480px) {
+
+    header h2 {
+        font-size: 24px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero-image img {
+        width: 190px;
+        height: 190px;
+    }
+
+    section:not(.hero) {
+        padding: 55px 5%;
+    }
+
+    section:not(.hero) > h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .social-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+
+
+
+ 
