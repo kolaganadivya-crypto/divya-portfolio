@@ -120,12 +120,13 @@ nav a:hover {
 /* Profile Photo */
 
 .hero-image img {
-    width: 300px;
-    height: 300px;
-    object-fit: cover;
+    width: 350px;
+    height: 350px;
     border-radius: 50%;
-    border: 7px solid var(--purple);
-    box-shadow: 0 0 35px rgba(167, 139, 250, 0.3);
+    object-fit: contain;
+    object-position: center;
+    background: #ffffff;
+    border: 6px solid #a78bfa;
 }
 
 /* Common Sections */
